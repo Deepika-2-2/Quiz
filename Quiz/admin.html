@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Admin Panel | Quiz App</title>
+</head>
+<body>
+  <div class="quiz-container">
+    <h2>Admin Panel</h2>
+    <form id="addQuestionForm">
+      <input type="text" id="question" placeholder="Enter question" required />
+      <input type="text" id="optionA" placeholder="Option A" required />
+      <input type="text" id="optionB" placeholder="Option B" required />
+      <input type="text" id="optionC" placeholder="Option C" required />
+      <input type="text" id="optionD" placeholder="Option D" required />
+      <input type="text" id="correct" placeholder="Correct option (a/b/c/d)" required />
+      <button type="submit">Add Question</button>
+    </form>
+
+    <h3>Available Questions</h3>
+    <ul id="questionList"></ul>
+    <br />
+    <button onclick="logout()">Logout</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

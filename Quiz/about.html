@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Online Quiz System</title>
+    <style>
+        /* Reset some default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #8e44ad;
+            padding: 15px 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        nav h1 {
+            color: #fff;
+            font-size: 24px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+        
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            background-color: #8e44ad;
+        }
+
+        /* About Section */
+        .about {
+            max-width: 900px;
+            margin: 80px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 28px;
+            color: #8e44ad;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 12px;
+            line-height: 1.7;
+        }
+
+        .about strong {
+            color: #8e44ad;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            background-color: #8e44ad;
+            padding: 12px;
+            color: white;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1>Online Quiz System</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About Us</a></li>
+            <li><a href="login.html" id="loginBtn">Login</a></li>
+            <li><a href="#" id="logoutBtn" style="display: none;">Logout</a></li>
+        </ul>
+    </nav>
+
+    <section class="about">
+        <h2>About Our Quiz System</h2>
+        <p>This platform is designed to make learning fun and interactive. You can attempt quizzes,
+           review your scores, and even become an admin to add your own questions.</p>
+        <p>Developed by <strong>Deepika</strong>.</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Online Quiz System | All Rights Reserved
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
